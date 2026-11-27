@@ -66,12 +66,6 @@ An interactive dashboard focused on order fulfillment, delivery performance, fre
 - Data Visualization
 - Interactive Dashboards
 
-## Download Complete Power BI Workbook
-
-The complete Power BI workbook contains all four dashboard projects.
-
-Click here to view/download the Power BI Portfolio Workbook(https://drive.google.com/file/d/190RjMoNM7WBLm9_1SJfWoQeQ0wg6-d5u/view?usp=drive_link)
-
 ## About Me
 
 **Aspiring Data Analyst | MIS Analyst**
